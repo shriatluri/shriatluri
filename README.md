@@ -1,19 +1,14 @@
 ### Hey, I'm Shri 👋
 
-I’m passionate about AI-driven software and shipping valuable products to end users, specifically SMBs.
-
----
-
-### Website
 Check out my [website](https://www.shriatluri.com/)
 
 ---
 
-### Tech I Work With
-Python · JavaScript · TypeScript · React · Node.js · Flutter · Firebase  
-PostgreSQL · Snowflake ·  Databricks · Redis · Kafka · Docker · AWS · GCP
+### Tech I Work With:
+Python · JavaScript · TypeScript · React · Node.js · Go · gRPC
+PostgreSQL · Snowflake ·  Databricks · Redis · Kafka · Docker · AWS
 
 ---
 
-### I’m Learning More About
-Inference Engineering, Computer Use, and AI employees
+### I’m Learning More About:
+Inference Engineering, Desktop Computer Use, and AI employees / Personal Intelligence
