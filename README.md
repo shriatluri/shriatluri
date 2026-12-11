@@ -1,6 +1,6 @@
 ### Hey, I'm Shri 👋
 
-Website: shriatluri.com
+Website: [shriatluri.com](shriatluri.com)
 
 Email: shriatluri1@gmail.com
 
